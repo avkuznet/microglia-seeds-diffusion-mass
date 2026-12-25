@@ -1,7 +1,7 @@
 # P210 — microglial carrier–diffusion model of Aβ propagation into neural grafts
 
-MATLAB implementation for *"Microglial seeding and diffusive mass supply in a model of
-amyloid-β propagation into neural grafts."*
+MATLAB implementation for *"Microglia deliver the seeds and diffusion delivers most of the
+mass: a model of amyloid-β propagation into neural grafts."*
 
 Base MATLAB only, no toolboxes; developed and run on R2026a. MIT licence.
 
@@ -10,7 +10,7 @@ Base MATLAB only, no toolboxes; developed and run on R2026a. MIT licence.
 ```matlab
 p210_calibrate      % fit the six constants, writes p210_fitted.mat   (~4 min)
 run_all             % print every number quoted in the paper          (~30 s)
-make_figures        % write Figs 1-8 and S1-S3 to ../figures           (~60 s)
+make_figures        % write Figs 1-9 and S1-S3 to ../figures           (~60 s)
 p210_assumed        % Table S1: assumed inputs halved and doubled
 p210_irf8           % Table S2: Irf8-/- with host and graft constrained separately (~6 min)
 p210_readouts       % Table S3: the observation rule                  (~25 min)
@@ -57,7 +57,7 @@ spurious extrema at the migration front.
 | `p210_calibrate.m` | fits the six free constants to six published targets, and `fchiLes` for the Irf8⁻ᐟ⁻ lesion run |
 | `p210_data.m` | measurements from the Source Data files of d'Errico et al. (2022) |
 | `run_all.m` | reproduces every number quoted in the paper |
-| `make_figures.m` | Figs 1–8 and S1–S3 |
+| `make_figures.m` | Figs 1–9 and S1–S3 |
 | `p210_lesioncases.m` | the laser-lesion comparison with genotype-specific baselines (Table S4): the Irf8⁻ᐟ⁻ run with its own window baseline, reduced cargo per cell, reduced motility and a lower surrounding load; the Irf8⁺ᐟ⁺ run with its baseline halved and doubled |
 | `p210_irf8.m` | Irf8⁻ᐟ⁻ recipients with host and graft constrained separately (Table S2): host density 0.133, 0.355, 0.825 or 1.0; the low graft density produced by a reduced graft capacity, with or without weak chemotaxis, or by reduced motility; the cargo of removed cells staying or leaving; cargo per cell at the measured 0.663. Nothing is fitted to the graft load |
 | `p210_readouts.m` | how far the results depend on the observation rule (Table S3): Eq. (14), the section formula at 25 µm, the planar limit, shallower and steeper visibility curves, and intracellular cargo read as stained area, each refitted to the same three targets (`k_a`, `perPercent`, `m_seed`) |

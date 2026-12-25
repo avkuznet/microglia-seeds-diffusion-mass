@@ -171,7 +171,7 @@ for k = [i4 i16]
     fprintf('  %6.0f   %+10.3f    %+10.3f\n', TS(k)/7, ...
         dB.loadPct(k) - dN.loadPct(k), dB.hostPct(k) - dN.hostPct(k));
 end
-fprintf('  [Fig. 7a shows the 4-week change, swept over the export length.]\n');
+fprintf('  [Fig. 8a shows the 4-week change, swept over the export length.]\n');
 
 fprintf('\n--- graft amyloid load, %% of area ------------------------\n');
 fprintf('   weeks    base    Irf8-/-   BLZ945    aged    no carrier\n');

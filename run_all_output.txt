@@ -105,7 +105,7 @@
    weeks   graft change   host change   (percentage points of area)
        4       +0.586        -0.102
       16       +2.397        -0.308
-  [Fig. 7a shows the 4-week change, swept over the export length.]
+  [Fig. 8a shows the 4-week change, swept over the export length.]
 
 --- graft amyloid load, % of area ------------------------
    weeks    base    Irf8-/-   BLZ945    aged    no carrier
